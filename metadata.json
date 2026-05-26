@@ -1,0 +1,6 @@
+{
+  "name": "La Bondiett",
+  "description": "Cafetería La Bondiett - Un espacio para bajar el ritmo en Yanahuara, Arequipa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
